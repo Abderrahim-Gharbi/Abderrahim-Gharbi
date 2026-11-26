@@ -12,7 +12,7 @@
 
 With **15+ years of experience** and numerous projects delivered across multiple industries, I combine two complementary skill sets: **software engineering** and **IT infrastructure**.
 
-I design and build mission-critical business applications, and I also deploy, secure and maintain the systems, networks and telephony they run on. From database architecture and backend APIs to servers, virtualization and network operations, I own projects end to end.
+I design and build mission-critical business applications, and I also deploy, secure and maintain the systems, databases, networks and telephony they run on. From database architecture and backend APIs to servers, virtualization and network operations, I own projects end to end.
 
 ## 🚀 Software Development Stack
 
@@ -31,9 +31,12 @@ I design and build mission-critical business applications, and I also deploy, se
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square&logo=postman&logoColor=white)
 
-**Database**
+**Databases**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white)
 
 **DevOps & Tools**
@@ -75,6 +78,7 @@ I design and build mission-critical business applications, and I also deploy, se
 | 🌐 **DNS & AD DS** | Domain design, user and group management, GPO, DNS zones and records |
 | 📧 **Microsoft Exchange** | Mailbox management, mail flow, connectors, maintenance and support |
 | 🐧 **Linux & Nginx** | Server administration, reverse proxy, SSL, web hosting and deployment |
+| 🗄️ **Database Administration** | PostgreSQL, MariaDB/MySQL and SQL Server: installation, backup and restore, performance tuning, security |
 | 📈 **System Monitoring** | Availability and performance supervision, alerting, proactive maintenance |
 | ☁️ **VMware vCenter & ESXi** | Virtual infrastructure, VM provisioning, resources, snapshots and backups |
 | 🔌 **Cisco Networking** | Switching, routing, VLANs, network security and troubleshooting |
@@ -96,7 +100,7 @@ I design and build mission-critical business applications, and I also deploy, se
 - Full-stack web application development
 - SaaS platforms (multi-tenant, scalable, secure)
 - REST API development
-- Database architecture
+- Database architecture and administration (PostgreSQL, MariaDB, MySQL, SQL Server)
 - Business process automation
 - Windows and Linux server administration
 - Network, virtualization and telephony infrastructure management
