@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Abderrahim Gharbi 👋</h1>
-<h3 align="center">Senior Full-Stack Developer | Business Applications Architect | SaaS Solutions</h3>
+<h3 align="center">Senior Full-Stack Developer | IT Infrastructure & Systems Engineer | SaaS Solutions</h3>
 
 <p align="center">
   <a href="https://www.multisphere-it.com"><img src="https://img.shields.io/badge/Website-multisphere--it.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
@@ -10,11 +10,11 @@
 
 ## 👨‍💻 About Me
 
-With **15+ years of experience** and numerous projects delivered across multiple industries, I design, build and ship mission-critical business management software for companies that need reliable, scalable and maintainable systems.
+With **15+ years of experience** and numerous projects delivered across multiple industries, I combine two complementary skill sets: **software engineering** and **IT infrastructure**.
 
-I own projects end to end: requirements analysis, database architecture, backend APIs, modern responsive interfaces, deployment and long-term support.
+I design and build mission-critical business applications, and I also deploy, secure and maintain the systems, networks and telephony they run on. From database architecture and backend APIs to servers, virtualization and network operations, I own projects end to end.
 
-## 🚀 Tech Stack
+## 🚀 Software Development Stack
 
 **Frontend**
 
@@ -43,6 +43,43 @@ I own projects end to end: requirements analysis, database architecture, backend
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![PM2](https://img.shields.io/badge/PM2-2B037A?style=flat-square&logo=pm2&logoColor=white)
 
+## 🖥️ IT Infrastructure & Systems Administration
+
+**Systems & Directory Services**
+
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white)
+![Active Directory](https://img.shields.io/badge/Active_Directory_(AD_DS)-0078D4?style=flat-square&logo=microsoft&logoColor=white)
+![DNS](https://img.shields.io/badge/DNS-1E88E5?style=flat-square&logo=cloudflare&logoColor=white)
+![Exchange](https://img.shields.io/badge/Microsoft_Exchange-0078D4?style=flat-square&logo=microsoftexchange&logoColor=white)
+
+**Linux & Web Servers**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+
+**Virtualization & Monitoring**
+
+![VMware vCenter](https://img.shields.io/badge/VMware_vCenter-607078?style=flat-square&logo=vmware&logoColor=white)
+![VMware ESXi](https://img.shields.io/badge/VMware_ESXi-607078?style=flat-square&logo=vmware&logoColor=white)
+![Monitoring](https://img.shields.io/badge/System_Monitoring-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+
+**Networks & Telephony**
+
+![Cisco](https://img.shields.io/badge/Cisco_Networking-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![Alcatel PABX](https://img.shields.io/badge/Alcatel_PABX-0A3D91?style=flat-square)
+![VoIP](https://img.shields.io/badge/VoIP-00A859?style=flat-square)
+
+| Domain | Scope |
+|---|---|
+| 🪟 **Windows Server** | Installation, configuration, hardening, updates and troubleshooting |
+| 🌐 **DNS & AD DS** | Domain design, user and group management, GPO, DNS zones and records |
+| 📧 **Microsoft Exchange** | Mailbox management, mail flow, connectors, maintenance and support |
+| 🐧 **Linux & Nginx** | Server administration, reverse proxy, SSL, web hosting and deployment |
+| 📈 **System Monitoring** | Availability and performance supervision, alerting, proactive maintenance |
+| ☁️ **VMware vCenter & ESXi** | Virtual infrastructure, VM provisioning, resources, snapshots and backups |
+| 🔌 **Cisco Networking** | Switching, routing, VLANs, network security and troubleshooting |
+| ☎️ **Alcatel PABX & VoIP** | Telephony administration, extensions, IP telephony and SIP integration |
+
 ## 💼 Featured Projects
 
 | Project | Description |
@@ -61,6 +98,9 @@ I own projects end to end: requirements analysis, database architecture, backend
 - REST API development
 - Database architecture
 - Business process automation
+- Windows and Linux server administration
+- Network, virtualization and telephony infrastructure management
+- Application deployment and production monitoring
 
 ## 📊 GitHub Stats
 
